@@ -1,0 +1,768 @@
+{
+    "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+    "sites": [
+        {
+            "key": "Douban",
+            "name": "欢迎使用李洋影视-点击此处查看全部资源-公众号-李洋李洋",
+            "type": 3,
+            "api": "csp_NewDouBanGuard",
+            "indexs": 1,
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+        },
+        {
+            "key": "Wexconfig",
+            "name": "李洋🛠┃看4K网盘扫码配置中心",
+            "type": 3,
+            "api": "csp_PanConfigGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
+            "style": {
+                "type": "list"
+            }
+        },
+        {
+            "key": "MyPan",
+            "name": "李洋👽┃个人网盘文件",
+            "type": 3,
+            "api": "csp_MyPanGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
+            "style": {
+                "type": "list"
+            }
+        },
+        {
+            "key": "花卷",
+            "name": "李洋🔴┃花卷4K画质",
+            "type": 3,
+            "api": "csp_AiNewHuaJuanGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AiNewHuBan",
+            "name": "李洋🔴┃虎斑4K画质",
+            "type": 3,
+            "api": "csp_AiNewHuBanGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AiNewGuanYing",
+            "name": "李洋🔴┃隆艺4K画质",
+            "type": 3,
+            "api": "csp_AiNewGuanYingGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AiNewMuOu",
+            "name": "李洋🔴┃木偶4K画质",
+            "type": 3,
+            "api": "csp_AiNewMuOuGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AiNewDuoDuo",
+            "name": "李洋🔴┃哆哆4K画质",
+            "type": 3,
+            "api": "csp_AiNewDuoDuoGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AiNewJuTou",
+            "name": "李洋🔴┃桔透4K画质",
+            "type": 3,
+            "api": "csp_AiNewJuTouGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AiNewLibvio",
+            "name": "李洋🔴┃李扬4K画质",
+            "type": 3,
+            "api": "csp_AiNewLibvioGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "原盘",
+            "name": "李洋🔴┃圆盘4K画质",
+            "type": 3,
+            "api": "csp_AiNewZhiNan4KGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "下饭",
+            "name": "李洋🔴丨诗琳4K画质",
+            "type": 3,
+            "api": "csp_WexAiJuXiaFanGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexAiJuZhi",
+            "name": "李洋🔴丨橘子4K画质",
+            "type": 3,
+            "api": "csp_WexAiJuZhiGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexHanXiaoQuan",
+            "name": "李洋🔵┃韩剧2K画质",
+            "type": 3,
+            "api": "csp_WexAiHanXiaoQuanGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexAiYueYue",
+            "name": "李洋🔵┃舒舒2K画质",
+            "type": 3,
+            "api": "csp_WexAiYueYueGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexAiGuLu",
+            "name": "李洋🔵丨轱辘2K画质",
+            "type": 3,
+            "api": "csp_WexAiGuLuGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexAiDuBoKu",
+            "name": "李洋🔵┃独播2K画质",
+            "type": 3,
+            "api": "csp_WexAiDuBoKuGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexAiWenCai",
+            "name": "李洋🔵┃文采2K画质",
+            "type": 3,
+            "api": "csp_WexAiWenCaiGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AppV7 | 大师兄",
+            "name": "李洋🔵┃尸兄2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Dsx",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "AppV7 | 粉猪追剧",
+            "name": "李洋🔵┃杜杜2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Fz",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "AppV7 | 追剧达人",
+            "name": "李洋🔵┃追剧2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Zjdr",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "AppV7 | 蒙太奇",
+            "name": "李洋🔵┃佩奇2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Mtq",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "AppV7 | 零零七影视",
+            "name": "李洋🔵┃粼粼2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Llq",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "AppV7 | 小黄人",
+            "name": "李洋🔵┃黄蓉2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Xhr",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "WexAiReBo",
+            "name": "李洋🔵┃热播2K画质",
+            "type": 3,
+            "api": "csp_WexAiReBoGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "WexAiBoBo",
+            "name": "李洋🔵┃扬扬2K画质",
+            "type": 3,
+            "api": "csp_WexAiBoBoGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AppV7 | 小柚子",
+            "name": "李洋🔵┃艺艺2K画质",
+            "type": 3,
+            "api": "csp_WexAppV7Guard",
+            "searchable": 1,
+            "changeable": 0,
+            "ext": {
+                "config": "AppV7Xyz",
+                "proxyImg": false
+            },
+            "timeout": 120
+        },
+        {
+            "key": "LiveAiHuYa",
+            "name": "李洋🎦┃虎牙直播",
+            "type": 3,
+            "api": "csp_LiveAiHuYaGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "LiveAiDouYu",
+            "name": "李洋🎦┃斗鱼直播",
+            "type": 3,
+            "api": "csp_LiveAiDouYuGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "LiveAiBiLi",
+            "name": "李洋🎦┃哔哩直播",
+            "type": 3,
+            "api": "csp_LiveAiBiLiGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "ManJuAiHongGuo",
+            "name": "李洋📺┃果果漫剧",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_ManJuAiHongGuoGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "ManJuAiHuoLong",
+            "name": "李洋📺┃妃妃漫剧",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_ManJuAiHuoLongGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "ManJuAiQiMao",
+            "name": "李洋📺┃猫猫漫剧",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_ManJuAiQiMaoGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "DuanJuAiHaoKan",
+            "name": "李洋📺┃看看短剧",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_DuanJuAiHaoKanGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "DuanJuAiWeiGuan",
+            "name": "李洋📺┃薇薇短剧",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_DuanJuAiWeiGuanGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "AnimeAiMoDu",
+            "name": "李洋⭕┃魔都动漫",
+            "type": 3,
+            "api": "csp_AnimeAiMoDuGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "BookHongGuo",
+            "name": "李洋💓‍┃乐乐听书",
+            "type": 3,
+            "api": "csp_BookHongGuoGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "BookAiShiJie",
+            "name": "李洋💓‍┃吉吉听书",
+            "type": 3,
+            "api": "csp_BookAiShiJieGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "BookAiYueTing",
+            "name": "李洋💓‍┃月月听书",
+            "type": 3,
+            "api": "csp_BookAiYueTingGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "timeout": 120
+        },
+        {
+            "key": "MusicAiQingTing",
+            "name": "李洋📻┃蜻蜓电台",
+            "type": 3,
+            "api": "csp_MusicAiQingTingGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "MusicAi163",
+            "name": "李洋🎵┃易听音乐",
+            "type": 3,
+            "api": "csp_MusicAi163Guard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "MusicAiKuWoa",
+            "name": "李洋🎵┃酷酷音乐",
+            "type": 3,
+            "api": "csp_MusicAiKuWoaGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "MusicAiKuWo",
+            "name": "李洋🎵┃窝窝音乐",
+            "type": 3,
+            "api": "csp_MusicAiKuWoGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "SportAiKanQiuTong",
+            "name": "李洋🌐┃球赛直播",
+            "type": 3,
+            "api": "csp_SportAiKanQiuTongGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "style": {
+                "type": "list"
+            }
+        },
+        {
+            "key": "SportAiWwe",
+            "name": "李洋🌐┃WWE赛事",
+            "type": 3,
+            "api": "csp_SportAiWweGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "style": {
+                "type": "list"
+            }
+        },
+        {
+            "key": "bilibili",
+            "name": " 李洋🅱┃哔哩合集",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "style": {
+                "type": "rect",
+                "ratio": 1.433
+            },
+            "ext": {
+                "json": "https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt"
+            }
+        },
+        {
+            "key": "biliys",
+            "name": "李洋🅱┃哔哩影视",
+            "type": 3,
+            "api": "csp_BiliYsGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "bilixiqu",
+            "name": " 李洋🅱┃哔哩戏曲‍",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "style": {
+                "type": "rect",
+                "ratio": 1.433
+            },
+            "ext": {
+                "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/183E562_773_xiqu_20251130182006749newMediaImage.txt"
+            }
+        },
+        {
+            "key": "biliych",
+            "name": " 李洋🅱┃哔哩歌曲",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "style": {
+                "type": "rect",
+                "ratio": 1.433
+            },
+            "ext": {
+                "json": "https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkU9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3083f43a14e6b59f4bfe248478a3a8765b34bfdd/bilisong.txt"
+            }
+        },
+        {
+            "key": "少儿教育",
+            "name": "李洋📚┃少儿教育课程",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0,
+            "ext": {
+                "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt"
+            }
+        },
+        {
+            "key": "小学课堂",
+            "name": "李洋📚┃小学教育课程",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0,
+            "ext": {
+                "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt"
+            }
+        },
+        {
+            "key": "初中课堂",
+            "name": "李洋📚┃初中教育课程",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0,
+            "ext": {
+                "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/19B1839_773_chuzhong_20250828171521929newMediaImage.txt"
+            }
+        },
+        {
+            "key": "高中教育",
+            "name": "李洋📚┃高中教育课程",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0,
+            "ext": {
+                "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt"
+            }
+        },
+        {
+            "key": "push_agent",
+            "name": "💓‍李洋影视专用💓‍",
+            "type": 3,
+            "api": "csp_PushGuard",
+            "searchable": 1,
+            "changeable": 0
+        }
+    ],
+    "parses": [
+        {
+            "name": "李",
+            "type": 1,
+            "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
+        },
+        {
+            "name": "洋",
+            "type": 1,
+            "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
+        },
+        {
+            "name": "最",
+            "type": 1,
+            "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
+        },
+        {
+            "name": "帅",
+            "type": 1,
+            "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
+        }
+    ],
+    "doh": [
+        {
+            "name": "Google",
+            "url": "https://dns.google/dns-query",
+            "ips": [
+                "8.8.4.4",
+                "8.8.8.8"
+            ]
+        },
+        {
+            "name": "Cloudflare",
+            "url": "https://cloudflare-dns.com/dns-query",
+            "ips": [
+                "1.1.1.1",
+                "1.0.0.1",
+                "2606:4700:4700::1111",
+                "2606:4700:4700::1001"
+            ]
+        },
+        {
+            "name": "AdGuard",
+            "url": "https://dns.adguard.com/dns-query",
+            "ips": [
+                "94.140.14.140",
+                "94.140.14.141"
+            ]
+        },
+        {
+            "name": "DNSWatch",
+            "url": "https://resolver2.dns.watch/dns-query",
+            "ips": [
+                "84.200.69.80",
+                "84.200.70.40"
+            ]
+        },
+        {
+            "name": "Quad9",
+            "url": "https://dns.quad9.net/dns-quer",
+            "ips": [
+                "9.9.9.9",
+                "149.112.112.112"
+            ]
+        }
+    ],
+    "notice": "⚫李洋影视🔵祝您观影愉快🔴关注微信公众号-李洋李洋",
+    "rules": [
+        {
+            "name": "proxy",
+            "hosts": [
+                "hlsztemgsplive.miguvideo.com=hlsztemgsplive.188766.xyz",
+                "cache.ott.fifalive.itv.cmvideo.cn=fifalive.188766.xyz",
+                "iptv.huuc.edu.cn=huucv6.188766.xyz",
+                "raw.githubusercontent.com",
+                "googlevideo.com",
+                "cdn.v82u1l.com",
+                "cdn.iz8qkg.com",
+                "cdn.kin6c1.com",
+                "c.biggggg.com",
+                "c.olddddd.com",
+                "haiwaikan.com",
+                "www.histar.tv",
+                "youtube.com",
+                "uhibo.com",
+                ".*boku.*",
+                ".*nivod.*",
+                ".*ulivetv.*"
+            ]
+        },
+        {
+            "name": "海外看",
+            "hosts": [
+                "haiwaikan"
+            ],
+            "regex": [
+                "10.0099",
+                "10.3333",
+                "16.0599",
+                "8.1748",
+                "12.33",
+                "10.85"
+            ]
+        },
+        {
+            "name": "火山嗅探",
+            "hosts": [
+                "huoshan.com"
+            ],
+            "regex": [
+                "item_id="
+            ]
+        },
+        {
+            "name": "抖音嗅探",
+            "hosts": [
+                "douyin.com"
+            ],
+            "regex": [
+                "is_play_url="
+            ]
+        },
+        {
+            "name": "農民嗅探",
+            "hosts": [
+                "toutiaovod.com"
+            ],
+            "regex": [
+                "video/tos/cn"
+            ]
+        },
+        {
+            "name": "新视觉嗅探",
+            "hosts": [
+                "muzhi-video.bj.bcebos.com"
+            ],
+            "regex": [
+                "202403/"
+            ]
+        },
+        {
+            "name": "七新嗅探",
+            "hosts": [
+                "api.52wyb.com"
+            ],
+            "regex": [
+                "m3u8?pt=m3u8"
+            ]
+        },
+        {
+            "name": "夜市點擊",
+            "hosts": [
+                "yeslivetv.com"
+            ],
+            "script": [
+                "document.getElementsByClassName('vjs-big-play-button')[0].click()"
+            ]
+        },
+        {
+            "name": "毛驢點擊",
+            "hosts": [
+                "www.maolvys.com"
+            ],
+            "script": [
+                "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
+            ]
+        }
+    ],
+    "ads": [
+        "mozai.4gtv.tv",
+        "pv.vipwm.cc",
+        "static-mozai.4gtv.tv"
+    ],
+    "lives": [
+        {
+            "name": "李洋Kimentanm",
+            "type": 0,
+            "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+            "playerType": 2
+        },
+        {
+            "name": "李洋综合直播",
+            "type": 0,
+            "playerType": 2,
+            "url": "http://193.123.86.190:14888/TV/iptv.php",
+            "ua": "bingcha/1.1 (mianfeifenxiang) "
+        }
+    ],
+    "headers": [
+        {
+            "host": "hlsztemgsplive.miguvideo.com",
+            "header": {
+                "User-Agent": "bingcha/1.1 (mianfeifenxiang) "
+            }
+        }
+    ]
+}
